@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administración | VK Indumentaria</title><link rel="stylesheet" href="admin.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
+</head><body>
+<header><a href="index.html">← VER CATÁLOGO</a><strong>VK INDUMENTARIA</strong><span>ADMINISTRACIÓN</span></header>
+<main>
+<section class="panel" id="loginPanel"><h1>Ingresar al administrador</h1><p>Usá el correo y la contraseña del usuario que creaste en Supabase.</p>
+<form id="loginForm"><label>Correo electrónico<input id="email" type="email" required placeholder="tu correo"></label><label>Contraseña<input id="password" type="password" required placeholder="Tu contraseña"></label><button>INGRESAR</button></form><p id="loginMsg" class="msg"></p></section>
+<section class="panel hidden" id="adminPanel"><div class="top"><div><h1>Administrar productos</h1><p>Agregá, modificá o quitá productos del catálogo.</p></div><button id="logoutBtn" class="secondary">CERRAR SESIÓN</button></div>
+<form id="productForm"><input type="hidden" id="productId"><div class="fields">
+<label>Nombre del producto<input id="name" required placeholder="Ej.: Zapatilla urbana"></label>
+<label>Categoría<select id="category" required><option value="hombre">Ropa de hombre</option><option value="mujer">Ropa de mujer</option><option value="perfumes">Perfumes</option><option value="calzado">Calzado</option><option value="ofertas">Ofertas</option><option value="combos">Combos</option></select></label>
+<label>Precio en pesos<input id="price" type="text" inputmode="decimal" autocomplete="off" required placeholder="Ej.: 10000, 10.000 o 10,000"></label>
+<label>Talles / números / presentación<input id="sizes" placeholder="Ej.: S, M, L, XL"></label>
+<label class="wide">Descripción<textarea id="description" rows="3" placeholder="Detalles del producto"></textarea></label>
+<label class="wide">Foto del producto<input id="image" type="file" accept="image/*"></label></div>
+<div class="actions"><button id="saveBtn">GUARDAR PRODUCTO</button><button type="button" id="cancelBtn" class="secondary">LIMPIAR</button></div><p id="formMsg" class="msg"></p></form>
+<h2>Productos cargados</h2><div id="productList" class="product-list"></div></section>
+</main><script src="admin.js"></script></body></html>

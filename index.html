@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo online de VK Indumentaria. Ropa, calzado y perfumes.">
+  <title>VK Indumentaria | Catálogo</title>
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="VK Indumentaria, inicio">
+      <img src="assets/logo.webp" alt="Logo VK Indumentaria">
+      <span>VK <b>INDUMENTARIA</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="mainNav">
+      <a href="#hombre">Hombre</a>
+      <a href="#mujer">Mujer</a>
+      <a href="#perfumes">Perfumes</a>
+      <a href="#calzado">Calzado</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ESTILO · CALIDAD · ACTITUD</p>
+        <h1>Encontrá tu<br><span>próximo estilo.</span></h1>
+        <p>Ropa, zapatillas y perfumes en un solo lugar.</p>
+        <a class="primary-btn" href="#catalogo">VER CATÁLOGO <span>↓</span></a>
+      </div>
+      <div class="hero-logo"><img src="assets/logo.webp" alt=""></div>
+    </section>
+
+    <section class="intro" id="catalogo">
+      <p class="eyebrow">VK INDUMENTARIA</p>
+      <h2>Elegí lo que más te gusta</h2>
+      <p>Tocá la foto de cada producto para conocer sus detalles y consultar por WhatsApp.</p>
+      <div class="category-pills">
+        <a href="#hombre">Hombre</a><a href="#mujer">Mujer</a>
+        <a href="#perfumes">Perfumes</a><a href="#calzado">Calzado</a>
+      </div>
+    </section>
+
+    <div id="catalogSections"></div>
+
+    <section class="location-section" id="ubicacion">
+      <div class="location-copy">
+        <p class="eyebrow">VENÍ A VISITARNOS</p>
+        <h2>¿Dónde estamos?</h2>
+        <p id="addressText">Agregá aquí la dirección de tu local.</p>
+        <a class="primary-btn" id="mapsButton" href="#" target="_blank" rel="noopener">CÓMO LLEGAR ↗</a>
+      </div>
+      <div class="map-frame" id="mapFrame">
+        <div class="map-placeholder"><span>⌖</span><b>Tu local en el mapa</b><small>Configurá la dirección en script.js</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+      <h2>¿Tenés alguna consulta?</h2>
+      <p>Escribinos por el medio que te quede más cómodo.</p>
+      <div class="social-links" id="socialLinks"></div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#inicio" class="footer-brand">VK INDUMENTARIA</a>
+    <p>Ropa · Zapatillas · Perfumes</p>
+    <small>© <span id="year"></span> VK Indumentaria. Todos los derechos reservados.</small>
+  </footer>
+
+  <a class="whatsapp-float" id="floatingWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">✆</a>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

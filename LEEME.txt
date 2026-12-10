@@ -1,0 +1,22 @@
+VK INDUMENTARIA - CATÁLOGO CON ADMINISTRACIÓN
+
+ARCHIVOS
+- index.html: catálogo público.
+- admin.html: panel para cargar y administrar productos.
+- supabase-config.js: conexión con Supabase.
+
+PARA USAR
+1. Abrí esta carpeta en Visual Studio Code.
+2. Iniciá Live Server desde index.html.
+3. Para administrar, abrí admin.html (por ejemplo: http://127.0.0.1:5500/admin.html).
+4. Iniciá sesión con el correo y contraseña del usuario administrador que creaste en Supabase.
+5. Cargá nombre, categoría, precio, talles y foto; tocá GUARDAR PRODUCTO.
+6. Abrí index.html para ver los productos publicados. Se actualizan desde Supabase.
+
+CATEGORÍAS: hombre, mujer, perfumes, calzado, ofertas y combos.
+
+IMPORTANTE
+- La clave incluida es la clave PUBLICABLE, apta para frontend con RLS. Nunca agregues una clave sb_secret ni service_role a estos archivos.
+- El bucket product-images debe existir y ser público; ya fue creado durante la configuración.
+- No vuelvas a ejecutar el SQL de creación de tablas.
+- Para publicar en GitHub Pages, subí todos los archivos y carpetas manteniendo la misma estructura.
