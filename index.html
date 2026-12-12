@@ -20,6 +20,7 @@
       <a href="#mujer">Mujer</a>
       <a href="#perfumes">Perfumes</a>
       <a href="#calzado">Calzado</a>
+      <a href="#videos">Videos</a>
       <a href="#ubicacion">Ubicación</a>
     </nav>
   </header>
@@ -41,12 +42,25 @@
       <h2>Elegí lo que más te gusta</h2>
       <p>Tocá la foto de cada producto para conocer sus detalles y consultar por WhatsApp.</p>
       <div class="category-pills">
-        <a href="#hombre">Hombre</a><a href="#mujer">Mujer</a>
-        <a href="#perfumes">Perfumes</a><a href="#calzado">Calzado</a>
+        <a href="#hombre">Hombre</a>
+        <a href="#mujer">Mujer</a>
+        <a href="#perfumes">Perfumes</a>
+        <a href="#calzado">Calzado</a>
       </div>
     </section>
 
     <div id="catalogSections"></div>
+
+    <section class="videos-section" id="videos">
+      <div class="videos-heading">
+        <p class="eyebrow">VK INDUMENTARIA</p>
+        <h2>Conocé nuestros productos</h2>
+        <p>Descubrí nuestras prendas, zapatillas y perfumes en video.</p>
+      </div>
+      <div class="videos-grid" id="videosGrid">
+        <p class="videos-empty">Próximamente encontrarás nuestros videos.</p>
+      </div>
+    </section>
 
     <section class="location-section" id="ubicacion">
       <div class="location-copy">
@@ -75,6 +89,20 @@
   </footer>
 
   <a class="whatsapp-float" id="floatingWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp">✆</a>
+
+  <!-- Ventana para reproducir videos ampliados -->
+  <div class="video-modal" id="videoModal" aria-hidden="true">
+    <div class="video-modal-backdrop" data-close-video></div>
+    <div class="video-modal-content" role="dialog" aria-modal="true" aria-label="Reproductor de video">
+      <button class="video-modal-close" id="closeVideoModal" type="button" aria-label="Cerrar video">×</button>
+      <video id="modalVideo" controls playsinline></video>
+      <div class="video-modal-info">
+        <h3 id="modalVideoTitle"></h3>
+        <p id="modalVideoDescription"></p>
+      </div>
+    </div>
+  </div>
+
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="supabase-config.js"></script>
   <script src="script.js"></script>
